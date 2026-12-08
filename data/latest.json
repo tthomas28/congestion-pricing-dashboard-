@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:33:41.586Z",
+  "updatedAt": "2026-12-08T03:25:49.101Z",
   "traffic": {
     "updatedAt": "2026-10",
     "reductionPct": 1.5,
@@ -92,7 +92,7 @@
       },
       {
         "month": "2026-10",
-        "count": 15504125
+        "count": 15503180
       }
     ]
   },
@@ -329,6 +329,12 @@
   },
   "news": [
     {
+      "headline": "Congestion pricing toll increase remains on track for 2028, Hochul says",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1jUWdQazF6VUxvQlFUbXgyejFyZkJWSENGZWthNkhSZ2lVUVVqOGRFMjE1S2laUFhiVjRZSkgtbHBNc1JTZzNvajZqTG9PeWxON0JRencxVFZkMjVVekNHRmhaQXBkWUU3bWlnT2tRdGtMNVg5M2F6Z3pwRUtMeHg0VmkyOTZnN2VSbW1BdHBkWFhsRGJqdGZWMEZxVjlzaXgzd25JcFlRUEhpcEV6dkt4bk1nY3BXc0dtcGFjRlBfUHQ4MzBuMGkwV29IdzhE?oc=5",
+      "date": "2026-11-17",
+      "publication": "Spectrum News NY1"
+    },
+    {
       "headline": "NYC congestion pricing report – Environment &amp; Health Data Portal",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3FscmtDWDlKN3hsbWRLcXBBM1Q5c2ZpZUlOVDYyc3Z4MHI0UnZkaDdlRUZtemJoV3k2TFFSUHljQnVvNWVOUVNnb3p2UEtTUThHcTA2dUFYSklaZHdvaWphWUFnZ0RiSlFXWENMdWdUaGRkQlV5V0puNGxEVHlLaXB0WkI2Z2QyUndxQkNn?oc=5",
       "date": "2026-08-14",
@@ -341,28 +347,10 @@
       "publication": "Land Line Media"
     },
     {
-      "headline": "Less Traffic, Better Transit: On Its First Anniversary, Governor Hochul Celebrates Transformational Success of Congestion Pricing",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcl9wcHptczFBaWc3aTdpNERLOWFETkQ2Zks4djZQeGVTR0RCcFRua2pUS2NmcUowemJDTUg1TzlGcWlOWUR4SFFqeW1hbmhaUXVZSUk3Q3pVT3FRMHJKMFBmSHJWQ0t3dkplSThDU2JRcHQtSHZzMkNjWjhEZ0Vlb0ZhSV9IbTZDR1ZJSHZyVGN4SWk4a2pmM0lqWFhOTHBDcHBHUlBRSTJtQW83aGxyXzJOb0FqanJxVmlDdHVybmlGb2xw?oc=5",
-      "date": "2026-01-05",
-      "publication": "Governor Kathy Hochul (.gov)"
-    },
-    {
-      "headline": "NYC congestion pricing results one year later: Has the toll been a success?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzRCMFBtb1FlQm1NYVRPdXhUX0tkTUJDOTg0TFYzazVzTlNHRGVNU1JhLXE0cV9aTXZXb3N3OU9QVDZvZmcwRnc2Z2lsby1uMHlZcXRhVFhTaVZaRGNNZV9SWERELUhCQ180UnU4VUdhdUMyZEZjeVVKcEh4aHRGWVROYmotY09iaUh4QkxycVk2R0NNOExxeWp0V0FQQdIBowFBVV95cUxPaXpEQmIxVXFjeDlad2pzOWxVV0NlV0gyZll4VDRLM2Fwd0hjZmhFWGFVbmxxaEZVWkhycXozWENEMXFiX1VYYWNIdkxCMDgtSW5yTGZ2V3FSR1Q3OWRvS2I0djBSTVB5bTVVU28wWEltLXE2UWw5ZkRqSUhuZ3RkTHNBVm1ReVl4OU90ODZwQkRLSGllSDlnNFR4SzNOSnZLZHZn?oc=5",
-      "date": "2026-01-05",
-      "publication": "ABC7 New York"
-    },
-    {
-      "headline": "Climate School Experts on Congestion Pricing’s First Year",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm1MamFPdmVJYlRmbXRYdEJ1R1hPbVZ3VzNHZzR4TGJyZFVzTklmY3hoNVp5WmhHeU5JOEhkX1V5SWJfd1V2SnVpRS1iTVpkazlNa2hTQ3lBSEFQb194ajBhS0NYb3RjUUpTZ09KVkVwbm1Remxfa0xRU0FmWUlwYjAzdWJHajlIdXYtYzZLU3BnenNyVEpQRU01UDFjclI2aU5MQw?oc=5",
-      "date": "2026-04-21",
-      "publication": "Columbia University"
-    },
-    {
-      "headline": "Congestion relief zone results after year one suggest notable road safety benefits",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlV4VTlpbXd2a0ZoTWdGM01RbHZLcG82WklVbDRKRWFmOHZCbVlrMWJ0WHRLU2d6cjhkRWtxOWlWUkdTSzhLNVN0ZXJDLUNGTlBFRnItaEJwV1ZlWFplMnBlZXh1LUZrQXJaTE5mOEtLeWlYVnVoWF9HMmtsODdpV1J5NFVrUQ?oc=5",
-      "date": "2026-06-08",
-      "publication": "Medical Xpress"
+      "headline": "NYC Health Department releases Congestion Relief Zone air quality study results",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbEdDdGZxZFRGRE8wRmxJRWxsWjJxZ0ZUSVhrLW52amtuRlNISVQ1S1hEdFhhNDNJVktlMXUwOHhsM29FSWRKaC1iWTJKYUFLbm5jNFQtcFI4RlBVT2lfUXBlSDhLZmU1aUJGRzZ0TXdvN1E1SFl3bGNUWmd3d3ZaNkhOaUZkZUlDVEZaclBobGY4b1QtRmlUWkQ4eHNCX3VuMXZDSW5neHNaMUktVTVjbHZrY0toWGtYMnV4aHdNWXVRZzdJU3Nudi0ySzBvV2VZMnIzME5VTGZiN0p4SUoxSzRkWHZvS1diWUpROGdkTVpOaVBJTFNkN2VSN3VMQWpQbUVDRXllUkZuNjdv?oc=5",
+      "date": "2026-08-19",
+      "publication": "Mass Transit"
     },
     {
       "headline": "Congestion pricing has little to no effect on NYC parking: report",
@@ -371,10 +359,10 @@
       "publication": "Smart Cities Dive"
     },
     {
-      "headline": "NYC Health Department releases Congestion Relief Zone air quality study results",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbEdDdGZxZFRGRE8wRmxJRWxsWjJxZ0ZUSVhrLW52amtuRlNISVQ1S1hEdFhhNDNJVktlMXUwOHhsM29FSWRKaC1iWTJKYUFLbm5jNFQtcFI4RlBVT2lfUXBlSDhLZmU1aUJGRzZ0TXdvN1E1SFl3bGNUWmd3d3ZaNkhOaUZkZUlDVEZaclBobGY4b1QtRmlUWkQ4eHNCX3VuMXZDSW5neHNaMUktVTVjbHZrY0toWGtYMnV4aHdNWXVRZzdJU3Nudi0ySzBvV2VZMnIzME5VTGZiN0p4SUoxSzRkWHZvS1diWUpROGdkTVpOaVBJTFNkN2VSN3VMQWpQbUVDRXllUkZuNjdv?oc=5",
-      "date": "2026-08-19",
-      "publication": "Mass Transit"
+      "headline": "New York’s congestion pricing shaved a minute off ambulance response times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHMycTlQZmlJQXgtWGpLa0xGMkQycmVpcGR5Uk0zVmRJd0czZW11Qkc4VnJ5UDczMEhzSDVZUFM1aXlQOGhPYnNtMXlWUzI2ejRUTmVUVm5jeGFmZktrWGc0VW5YeVA0T2dfR3E1aDI3c2xTMUh4T0xJTTBGaGdmd3N5aWl1UkdDcTNOMUVQd3lVLXN4bXVnSWswQkxhMk1D?oc=5",
+      "date": "2026-07-08",
+      "publication": "Fortune"
     },
     {
       "headline": "Globe/Suffolk Poll Confirms That Fewer Drivers Would Clog City's Roadways If Boston Had Congestion Pricing",
@@ -383,10 +371,22 @@
       "publication": "Streetsblog Massachusetts"
     },
     {
-      "headline": "Congestion Pricing, One Year In: A Qualified Success",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnJwOVYxekkybGtWMjZKbGlCeThGa25DRFFYV203dkI5RlZTaDlaZm1FNGJOV2hKWXgwNU1uSnJyUjY5MXlUdkdHaURRQ2Y4b0l4RTUxWER1UXZTRnZ2ZlcwVk1QcHZQMW9hTHdiVnVxd3ZQNmE5NHFKUXE5YzQwNWpnZmRNQQ?oc=5",
-      "date": "2026-01-02",
-      "publication": "Vital City"
+      "headline": "NYC congestion pricing results one year later: Has the toll been a success?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzRCMFBtb1FlQm1NYVRPdXhUX0tkTUJDOTg0TFYzazVzTlNHRGVNU1JhLXE0cV9aTXZXb3N3OU9QVDZvZmcwRnc2Z2lsby1uMHlZcXRhVFhTaVZaRGNNZV9SWERELUhCQ180UnU4VUdhdUMyZEZjeVVKcEh4aHRGWVROYmotY09iaUh4QkxycVk2R0NNOExxeWp0V0FQQdIBowFBVV95cUxPaXpEQmIxVXFjeDlad2pzOWxVV0NlV0gyZll4VDRLM2Fwd0hjZmhFWGFVbmxxaEZVWkhycXozWENEMXFiX1VYYWNIdkxCMDgtSW5yTGZ2V3FSR1Q3OWRvS2I0djBSTVB5bTVVU28wWEltLXE2UWw5ZkRqSUhuZ3RkTHNBVm1ReVl4OU90ODZwQkRLSGllSDlnNFR4SzNOSnZLZHZn?oc=5",
+      "date": "2026-01-05",
+      "publication": "ABC7 New York"
+    },
+    {
+      "headline": "Less Traffic, Better Transit: On Its First Anniversary, Governor Hochul Celebrates Transformational Success of Congestion Pricing",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcl9wcHptczFBaWc3aTdpNERLOWFETkQ2Zks4djZQeGVTR0RCcFRua2pUS2NmcUowemJDTUg1TzlGcWlOWUR4SFFqeW1hbmhaUXVZSUk3Q3pVT3FRMHJKMFBmSHJWQ0t3dkplSThDU2JRcHQtSHZzMkNjWjhEZ0Vlb0ZhSV9IbTZDR1ZJSHZyVGN4SWk4a2pmM0lqWFhOTHBDcHBHUlBRSTJtQW83aGxyXzJOb0FqanJxVmlDdHVybmlGb2xw?oc=5",
+      "date": "2026-01-05",
+      "publication": "Governor Kathy Hochul (.gov)"
+    },
+    {
+      "headline": "Climate School Experts on Congestion Pricing’s First Year",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm1MamFPdmVJYlRmbXRYdEJ1R1hPbVZ3VzNHZzR4TGJyZFVzTklmY3hoNVp5WmhHeU5JOEhkX1V5SWJfd1V2SnVpRS1iTVpkazlNa2hTQ3lBSEFQb194ajBhS0NYb3RjUUpTZ09KVkVwbm1Remxfa0xRU0FmWUlwYjAzdWJHajlIdXYtYzZLU3BnenNyVEpQRU01UDFjclI2aU5MQw?oc=5",
+      "date": "2026-04-21",
+      "publication": "Columbia University"
     }
   ],
   "revenueAllocation": null
